@@ -1,4 +1,4 @@
-/* ============ VILIUSTA MSD — tokens ============ */
+/* ============ VILIUSTA MSD · tokens ============ */
 @font-face{
   font-family:'Playfair';font-style:normal;font-weight:400;font-stretch:100%;font-display:swap;
   src:url(/fonts/playfair-latin-ext.woff2) format('woff2');
@@ -67,7 +67,7 @@ a{color:inherit;text-decoration:none}
 .hl2{font-size:38px;line-height:1.12}
 p{text-wrap:pretty}
 
-/* masked line reveal — hidden only when JS present */
+/* masked line reveal: hidden only when JS present */
 .ln{display:block;overflow:hidden}
 .hl2 .ln{display:block}
 .ln>span{display:inline-block;will-change:transform}
@@ -104,7 +104,7 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity 380ms linear,transfor
 .nav-links a:hover::after{transform:scaleX(1)}
 .nav-tel{font-variant-numeric:tabular-nums;font-weight:500}
 
-/* ============ HERO — tamsi vonia per visą ekraną, tekstas ant viršaus ============ */
+/* ============ HERO · tamsi vonia per visą ekraną, tekstas ant viršaus ============ */
 .hero{position:relative;min-height:calc(100svh - 150px);display:flex;align-items:center;
   overflow:hidden;color:var(--dark-ink);background:var(--dark)}
 .hero-fig{position:absolute;inset:0}
@@ -239,7 +239,7 @@ html.js .frame.in img{transform:none;transition:transform var(--d-clip) var(--ea
   max-width:34ch;text-wrap:pretty}
 .rev-meta{margin-top:12px;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 
-/* button — one system */
+/* button: one system */
 .btn{display:inline-block;background:var(--clay);color:#FBF8F2;border:0;border-radius:var(--r);
   font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.02em;line-height:1;
   padding:17px 44px;cursor:pointer;
@@ -292,7 +292,7 @@ html.js .frame.in img{transform:none;transition:transform var(--d-clip) var(--ea
   font:inherit;font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;padding:10px}
 .lb-x:hover{opacity:.7}
 
-/* gallery cursor — dot in gallery, expands over frames, squeezes on press */
+/* gallery cursor: dot in gallery, expands over frames, squeezes on press */
 .gcur{position:fixed;top:0;left:0;z-index:40;width:74px;height:74px;border-radius:50%;
   border:1px solid transparent;background:transparent;
   display:flex;align-items:center;justify-content:center;pointer-events:none;

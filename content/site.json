@@ -1,0 +1,67 @@
+{
+ "brand": "Viliusta MSD",
+ "company": "MB Viliusta MSD",
+ "person": "Vilma Gradzevičiūtė",
+ "tel_display": "+370 620 28824",
+ "tel_href": "tel:+37062028824",
+ "email": "mbviliusta@gmail.com",
+ "area": "Giraitė, Kauno r.",
+ "area_note": "Atvykstame visoje Lietuvoje.",
+ "instagram": "https://www.instagram.com/viliusta.msd/",
+ "facebook": "https://www.facebook.com/viliustamsd/",
+ "paslaugos": "https://paslaugos.lt/mb-viliusta-msd-mi634",
+ "canonical_host": "https://viliusta.vercel.app",
+ "nav": [
+  {
+   "label": "Darbai",
+   "href": "/#darbai"
+  },
+  {
+   "label": "Technikos",
+   "href": "/technikos/"
+  },
+  {
+   "label": "Medžiagos",
+   "href": "/medziagos/"
+  },
+  {
+   "label": "Kainos",
+   "href": "/kainos/"
+  },
+  {
+   "label": "Apie",
+   "href": "/#apie"
+  }
+ ],
+ "reviews": [
+  {
+   "author": "Ernestas",
+   "year": "2023",
+   "text": "Itin sklandžiai ir maloniai vyko bendravimas. Kainą kokią sutarėm, tokia ir gavosi, jokių siurprizų.",
+   "service": null,
+   "_src": "index.html JSON-LD review (datePublished 2023-10-01); patvirtinta paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)",
+   "_note": "Paslauga neįvardyta nei atsiliepime, nei paslaugos.lt duomenyse."
+  },
+  {
+   "author": "Estella Trukhova",
+   "year": "2024",
+   "text": "Dekoratyvinio tinko ir uolos imitacijos darbai buvo kokybiškai atlikti, pilnai atitinkantys mūsų norimos dizaino vizijos.",
+   "service": "Dekoratyvinis tinkas ir uolos imitacija",
+   "_src": "index.html JSON-LD review (datePublished 2024-02-22); patvirtinta paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)",
+   "_note": "Paslauga paimta iš pačios atsiliepimo teksto."
+  },
+  {
+   "author": "Vaidas",
+   "year": "2024",
+   "text": "Liuks",
+   "service": null,
+   "_src": "index.html JSON-LD review (datePublished 2024-02-07); patvirtinta paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)",
+   "_note": "Paslauga neįvardyta."
+  }
+ ],
+ "rating": {
+  "value": "5,0",
+  "count": 3,
+  "_src": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+ }
+}

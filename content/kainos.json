@@ -1,0 +1,122 @@
+{
+  "page": {
+    "title": "Orientacinės sienų dekoravimo kainos | Viliusta MSD",
+    "h1": "Orientacinės kainos",
+    "meta_description": "Uolų imitacijos nuo 85 €, molio tinkas nuo 15 €/m², dekoratyvinis tinkavimas nuo 40 €/m². Kaina skaičiuojama pagal individualų projektą.",
+    "lead": {
+      "text": "Kaina skaičiuojama pagal individualų projektą.",
+      "_src": "captions.txt:241 (2023-05-23, post CsmKbKzt0h4)",
+      "adapted": true
+    },
+    "intro": [
+      {
+        "text": "Galutinės kainos derinamos individualiai.",
+        "_src": "data/wayback/dekoratyvinis-tinkavimas.txt (viliusta.lt/dekoratyvinis-tinkavimas, Wayback snapshot 20260106141253)"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "service": "Uolų imitacijos",
+      "price": "nuo 85 €",
+      "unit": "",
+      "technique": "uolu-imitacija",
+      "description": {
+        "text": "Uolos imitacija, pagal individualius pageidavimus.",
+        "_src": "captions.txt:231 (2023-07-29, post CvStP9ctee9)"
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)",
+      "note": "kaina už objektą, tikslinama pagal plotą ir sudėtingumą",
+      "note_src": "Evolvia (Martis) 2026-09-09; laukiama kliento patvirtinimo"
+    },
+    {
+      "service": "Molio tinkas",
+      "price": "nuo 15 €",
+      "unit": "/m²",
+      "technique": "molio-tinkas",
+      "description": {
+        "text": "Tinka tiek dideliems plotams, tiek kuriant akcentines sienas.",
+        "_src": "captions.txt:245 (2023-05-10, post CsEDZe2NQ0o)",
+        "adapted": true
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+    },
+    {
+      "service": "Dekoratyvinis tinkavimas",
+      "price": "nuo 40 €",
+      "unit": "/m²",
+      "technique": "dekoratyvinis-tinkas",
+      "description": {
+        "text": "Sienų dekoravimas tinku yra gana paprastas sprendimas, kuris taupo laiką ir nėra neįperkamas.",
+        "_src": "data/wayback/paslaugos.txt (viliusta.lt/paslaugos, Wayback snapshot 20250906061501)"
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+    },
+    {
+      "service": "Dekoratyvinis dažymas",
+      "price": "nuo 27 €",
+      "unit": "/m²",
+      "technique": "dekoratyvinis-dazymas",
+      "description": {
+        "text": "Dekoratyvinis dažymas yra ekonomiškesnis būdas dekoruoti sienas palyginus su dekoratyviniu tinkavimu, tad klientams, pageidaujantiems labiau biudžetinio sienų dekoro, siūlome rinktis būtent dekoratyvinius dažus.",
+        "_src": "data/wayback/paslaugos.txt (viliusta.lt/paslaugos, Wayback snapshot 20250906061501)"
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+    },
+    {
+      "service": "Židinių apdaila",
+      "price": "nuo 50 €",
+      "unit": "/m²",
+      "technique": "zidiniu-apdaila",
+      "description": {
+        "text": "Židinio apdaila atlikta su Valpaint Meteor, dekoratyviu bet atsparumu pasižyminčiu tinku.",
+        "_src": "captions.txt:9 (2026-06-28, post DaJFwsWDBtp)",
+        "adapted": true
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+    },
+    {
+      "service": "Sienų dekoravimas",
+      "price": "nuo 25 €",
+      "unit": "/m²",
+      "technique": null,
+      "description": {
+        "text": "Kiekviena siena tampa unikali. Jokios kopijos. Jokio šablono. Tik gyva faktūra.",
+        "_src": "captions.txt:42 (2026-02-25, post DVLAn4pDGS4)"
+      },
+      "_src_price": "paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)",
+      "_note": "Technika nepriskirta: paslaugos.lt paslaugos aprašo, kuris ją susietų su konkrečia technika, neturime. Žr. SOURCES.md QUESTIONS."
+    }
+  ],
+  "process": [
+    {
+      "text": "pradinė vizija",
+      "_src": "captions.txt:33 (2026-03-21, post DWJQ7PiDAwC)"
+    },
+    {
+      "text": "rašto, spalvų korekcijų aptarimas ir koregavimas",
+      "_src": "captions.txt:33 (2026-03-21, post DWJQ7PiDAwC)",
+      "adapted": true
+    },
+    {
+      "text": "brėžiniai",
+      "_src": "captions.txt:33 (2026-03-21, post DWJQ7PiDAwC)"
+    },
+    {
+      "text": "Išklausysim, aptarsim, išrinksim, padarysim.",
+      "_src": "captions.txt:253 (2023-02-28, post CpOFCSTtuFo)",
+      "adapted": true
+    }
+  ],
+  "review": {
+    "text": "Kainą kokią sutarėm, tokia ir gavosi, jokių siurprizų.",
+    "author": "Ernestas",
+    "year": "2023",
+    "_src": "index.html JSON-LD review (datePublished 2023-10-01); patvirtinta paslaugos.lt/mb-viliusta-msd-mi634 (gyvas puslapis, patikrinta 2026-09-05, facts_verify.md)"
+  },
+  "note": {
+    "text": "Vertinam visumą, o visuma susideda iš daugybės intuityvių smulkmenų, kurių į sąmatą nesudėsi.",
+    "_src": "captions.txt:87 (2025-09-15, post DOoHyc6jCtk)",
+    "adapted": true
+  }
+}

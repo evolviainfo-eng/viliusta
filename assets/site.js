@@ -41,7 +41,7 @@ if (reduced || !('IntersectionObserver' in window)){
 var nav = document.getElementById('nav');
 var heroSec = document.querySelector('.hero');
 function navState(){
-  var limit = heroSec ? heroSec.offsetHeight - 90 : 10;
+  var limit = heroSec ? heroSec.offsetHeight - 90 : -1;
   nav.classList.toggle('on', (window.scrollY || 0) > limit);
 }
 addEventListener('scroll', navState, { passive: true });
@@ -64,7 +64,7 @@ if (deskOn() && !forceDesk && deskFine.matches && !reduced && window.Lenis){
       lenis.scrollTo(t, { offset: id === '#darbai' ? 0 : -72 });
     });
   });
-  /* Lenis nepriima klaviatūros — Home/End/PageUp/Down/rodyklės/tarpas per scrollTo */
+  /* Lenis nepriima klaviatūros: Home/End/PageUp/Down/rodyklės/tarpas per scrollTo */
   addEventListener('keydown', function(e){
     if (e.defaultPrevented) return;
     var t = e.target;
@@ -276,18 +276,32 @@ if (form){
       if (first) first.focus();
       return;
     }
-    /* DEMO režimas: siuntimas neprijungtas — įjungiant realų endpointą,
-       FormSubmit alias 54a654bd2d308825a09cbedad871fb37 jau aktyvuotas evolvia.info@gmail.com */
     var btn = form.querySelector('.btn-form');
     btn.disabled = true;
     note.className = 'form-note';
     note.textContent = 'Siunčiama…';
-    setTimeout(function(){
+    fetch('https://formsubmit.co/ajax/mbviliusta@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: name,
+        contact: contact,
+        message: msg,
+        _subject: 'Užklausa iš svetainės viliusta',
+        _template: 'table',
+        _captcha: 'false'
+      })
+    }).then(function(r){
+      if (!r.ok) throw new Error(r.status);
       note.className = 'form-note ok';
       note.textContent = 'Jūsų užklausa pateikta. Susisieksime per 1–2 darbo dienas.';
       form.reset();
+    }).catch(function(){
+      note.className = 'form-note err';
+      note.textContent = 'Nepavyko išsiųsti. Paskambinkite +370 620 28824 arba rašykite mbviliusta@gmail.com.';
+    }).then(function(){
       btn.disabled = false;
-    }, 700);
+    });
   });
 }
 })();

@@ -1,0 +1,1454 @@
+{
+ "generated": "2026-09-08",
+ "techniques": {
+  "uolu-imitacija": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/uolu-imitacija-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-01-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Veidrodis įrėmintas šviesaus uolos reljefo sienoje, fone matyti koridorius ir spintos",
+    "caption": "Kitą darbą nudirba apšvietimo ir šešėlių žaismas. Erdvė pasikeitė max!",
+    "year": "2025",
+    "post": "DFrcNjvNPUL",
+    "date": "2025-02-05",
+    "sr": "wdn",
+    "diff": 2.945
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/uolu-imitacija-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-02-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Šviesaus uolos reljefo paviršius iš arti, šoninė šviesa ryškina įtrūkius",
+    "caption": "Individualūs užsakymai-kiekvienas išskirtinis ir unikalus",
+    "year": "2024",
+    "post": "C7BYE0fNdg1",
+    "date": "2024-05-16",
+    "sr": "original",
+    "diff": 7.594
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-03-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Vonios kambarys su uolos reljefo sienomis, laisvai stovinčia vonia ir alyvmedžiu vazone",
+    "caption": "Kiek grubesnės ir intensyvesnės stilistikos darbas, jūsų akims ir vertinimui",
+    "year": "2026",
+    "post": "DYSZVFGjM6E",
+    "date": "2026-05-13",
+    "sr": "general",
+    "diff": 2.704
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-04-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Svetainės siena su uolos reljefu, televizoriumi ir šilta LED juosta palubėje",
+    "caption": "Po truputį renkasi darbų galerija",
+    "year": "2025",
+    "post": "DL2Zwf4NTEF",
+    "date": "2025-07-08",
+    "sr": "original",
+    "diff": 5.597
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-05-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Siauras koridorius su uolos reljefo sienomis ir akmens praustuvu gale",
+    "caption": "Vonios kambario pokyčiai. Nuo darbinių kadrų iki galutinių rezultatų reikia šiektiek kantrybės",
+    "year": "2025",
+    "post": "DJFPtxEtQmL",
+    "date": "2025-04-30",
+    "sr": "wdn",
+    "diff": 2.476
+   },
+   {
+    "nn": "06",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-06",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-06-1200.webp",
+    "w": 1200,
+    "h": 2131,
+    "orientation": "portrait",
+    "alt": "Uolos reljefo kolona, už jos matyti virtuvės zona",
+    "caption": "Labai smagu sugrįžti ir kartu pasigrožėti, labai labai",
+    "year": "2025",
+    "post": "DRRQse8DM6P",
+    "date": "2025-11-20",
+    "sr": "original",
+    "diff": 3.364
+   },
+   {
+    "nn": "07",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-07",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-07-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Uolos reljefo siena su įleista LED juosta, apšvietimas krenta iš viršaus",
+    "caption": "Uolų imitacija",
+    "year": "2025",
+    "post": "DIcMQVItEIx",
+    "date": "2025-04-14",
+    "sr": "wdn",
+    "diff": 2.883
+   },
+   {
+    "nn": "08",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-08",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-08-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Šviesus uolos reljefas virš tamsios apatinės juostos",
+    "caption": "Uolų imitacija",
+    "year": "2025",
+    "post": "DIcMQVItEIx",
+    "date": "2025-04-14",
+    "sr": "original",
+    "diff": 3.393
+   },
+   {
+    "nn": "09",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-09",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-09-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Uolos reljefo kolona tamsioje erdvėje, fone atviros durys",
+    "caption": "Individualūs užsakymai-kiekvienas išskirtinis ir unikalus",
+    "year": "2024",
+    "post": "C7BYE0fNdg1",
+    "date": "2024-05-16",
+    "sr": "original",
+    "diff": 6.461
+   },
+   {
+    "nn": "10",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-10",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-10-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Grafito spalvos uolos reljefas su šiltu šviesos ruožu palubėje",
+    "caption": "Grafito spalvos",
+    "year": "2024",
+    "post": "DB8NMWCtxdi",
+    "date": "2024-11-04",
+    "sr": "original",
+    "diff": 4.751
+   },
+   {
+    "nn": "11",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-11",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-11-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Uolos reljefo siena su alyvmedžio šakele priekiniame plane",
+    "caption": "Kiek grubesnės ir intensyvesnės stilistikos darbas, jūsų akims ir vertinimui",
+    "year": "2026",
+    "post": "DYSZVFGjM6E",
+    "date": "2026-05-13",
+    "sr": "original",
+    "diff": 3.986
+   },
+   {
+    "nn": "12",
+    "role": "gallery",
+    "base": "/img/t/uolu-imitacija-12",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/uolu-imitacija-12-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Lango niša su uolos reljefu, pro langą krenta dienos šviesa",
+    "caption": "Kitą darbą nudirba apšvietimo ir šešėlių žaismas. Erdvė pasikeitė max!",
+    "year": "2025",
+    "post": "DFrcNjvNPUL",
+    "date": "2025-02-05",
+    "sr": "wdn",
+    "diff": 2.661
+   }
+  ],
+  "molio-tinkas": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/molio-tinkas-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-01-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Molio tinko kolona prie lango, šoninė dienos šviesa",
+    "caption": "Molio tinkas, tai sienos, kurios kvėpuoja",
+    "year": "2026",
+    "post": "DTVgQlADIB-",
+    "date": "2026-01-10",
+    "sr": "original",
+    "diff": 5.988
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/molio-tinkas-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-02-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Žalsvo molio tinko paviršius iš arti, saulės šviesos įstrižainė ir plonos linijos",
+    "caption": "O kam lengva dirbt kai toks oras? Gaudom saulės zuikučius ir mes-tik ant sienų",
+    "year": "2024",
+    "post": "C6YFT2KtCZK",
+    "date": "2024-04-30",
+    "sr": "original",
+    "diff": 9.072
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-03-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Miegamojo galvūgalio siena su molio tinku ir paslėptu apšvietimu",
+    "caption": "Molio tinkas",
+    "year": "2023",
+    "post": "Cx8fFi1tG78",
+    "date": "2023-10-03",
+    "sr": "general",
+    "diff": 2.899
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-04-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Svetainės siena su molio tinku, televizoriumi ir orchidėja",
+    "caption": "Vilniaus centre esančiam butui dizaineris su klientais pasirinko motyvus artimus gamtai",
+    "year": "2024",
+    "post": "C65kLG0tKmP",
+    "date": "2024-05-13",
+    "sr": "original",
+    "diff": 4.087
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-05-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Svetainė su židiniu, šviesios molio tinko sienos ir medinės grindys",
+    "caption": "Tekstūros pajaust ar įžiūrėt per nuotraukas gaila nepavyks",
+    "year": "2025",
+    "post": "DN3lifVWG1l",
+    "date": "2025-08-27",
+    "sr": "general",
+    "diff": 2.051
+   },
+   {
+    "nn": "06",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-06",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-06-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Sieninis šviestuvas ant molio tinko, šviesos ratas ant paviršiaus",
+    "caption": "Natūralumas, kurį ne tik matai, bet ir jauti",
+    "year": "2026",
+    "post": "DTVgQlADIB-",
+    "date": "2026-01-10",
+    "sr": "original",
+    "diff": 5.242
+   },
+   {
+    "nn": "07",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-07",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-07-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Šviesiai žalsva molio tinko siena su orchidėja ir žvakidėmis",
+    "caption": "Vilniaus centre esančiam butui dizaineris su klientais pasirinko motyvus artimus gamtai",
+    "year": "2024",
+    "post": "C65kLG0tKmP",
+    "date": "2024-05-13",
+    "sr": "original",
+    "diff": 5.552
+   },
+   {
+    "nn": "08",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-08",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-08-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Molio tinkas su žvyriuku iš arti, matoma grūdėta frakcija",
+    "caption": "Molio tinkas su žvyriuku. Netik natūralumas ir jaukumas",
+    "year": "2023",
+    "post": "CsEDZe2NQ0o",
+    "date": "2023-05-10",
+    "sr": "general",
+    "diff": 2.745
+   },
+   {
+    "nn": "09",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-09",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-09-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Molio tinko paviršius įstrižoje šviesoje",
+    "caption": "Molio tinkas",
+    "year": "2023",
+    "post": "Cx8fFi1tG78",
+    "date": "2023-10-03",
+    "sr": "original",
+    "diff": 3.855
+   },
+   {
+    "nn": "10",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-10",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-10-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Sendinto molio tinko siena, netolygūs šviesūs ir tamsesni plotai",
+    "caption": "Sendinta siena, atlikta molio tinku",
+    "year": "2023",
+    "post": "Cs9WXU-IYOa",
+    "date": "2023-06-01",
+    "sr": "original",
+    "diff": 7.818
+   },
+   {
+    "nn": "11",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-11",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-11-1200.webp",
+    "w": 1200,
+    "h": 2131,
+    "orientation": "portrait",
+    "alt": "Molio tinko plokštuma prie lango, matomas visas sienos aukštis",
+    "caption": "Savaitė užbaigta vienu mėgstamiausių darbų. Rodom ką primoliavom",
+    "year": "2026",
+    "post": "DWGxV6LsIhA",
+    "date": "2026-03-20",
+    "sr": "original",
+    "diff": 4.534
+   },
+   {
+    "nn": "12",
+    "role": "gallery",
+    "base": "/img/t/molio-tinkas-12",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/molio-tinkas-12-1200.webp",
+    "w": 1200,
+    "h": 2134,
+    "orientation": "portrait",
+    "alt": "Molio tinko siena, švelnus perėjimas nuo šviesos į šešėlį",
+    "caption": "Dekoratyvinė molio tinko siena",
+    "year": "2025",
+    "post": "DLc9xDLNJ7C",
+    "date": "2025-06-28",
+    "sr": "wdn",
+    "diff": 2.349
+   }
+  ],
+  "dekoratyvinis-tinkas": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/dekoratyvinis-tinkas-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-01-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "SPA erdvė su baseinu, travertino tinkas ant sienų ir lubų, medžiai vazonuose",
+    "caption": "Birštone jau veikia romėniško stiliaus nauja spa erdvė. Lietėmės prie lubų bei sienų",
+    "year": "2025",
+    "post": "DL0aW-3t3h1",
+    "date": "2025-07-07",
+    "sr": "general",
+    "diff": 2.702
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/dekoratyvinis-tinkas-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-02-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Šukuotas bangos raštas dekoratyviniame tinke, šalia žalvario spalvos strypas",
+    "caption": "Maža dalelė iš vykdomo projekto, kolkas visko atskleist dar negalim",
+    "year": "2024",
+    "post": "C4ugrHatLrb",
+    "date": "2024-03-20",
+    "sr": "original",
+    "diff": 4.895
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-03-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Vonios kambarys su tamsiu reljefiniu tinku, medinė spintelė ir veidrodis",
+    "caption": "Atliktas reljefinis tinkavimas šoninėms sienoms bei luboms",
+    "year": "2023",
+    "post": "Cp2H99htq_H",
+    "date": "2023-03-16",
+    "sr": "general",
+    "diff": 2.559
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-04",
+    "widths": [
+     600,
+     1152
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-04-1152.webp",
+    "w": 1152,
+    "h": 1481,
+    "orientation": "portrait",
+    "alt": "Svetainė su apšviestomis reljefinėmis sienos plokštumomis ir sofa",
+    "caption": "Kiekvienas paviršius, rankų darbas, pritaikytas konkrečiai erdvei, jos šviesai ir nuotaikai",
+    "year": "2026",
+    "post": "DTgRZ3sDKGd",
+    "date": "2026-01-14",
+    "sr": "original",
+    "diff": 4.013
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-05-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "SPA koridorius su travertino tinku ir tamsiomis akmens plokštėmis",
+    "caption": "Travertino tinkas bei raštas derintas prie akmens",
+    "year": "2025",
+    "post": "DL0aW-3t3h1",
+    "date": "2025-07-07",
+    "sr": "general",
+    "diff": 2.821
+   },
+   {
+    "nn": "06",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-06",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-06-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "SPA masažo kabinetas su šviesiu tinku ir šiltu apšvietimu",
+    "caption": "Travertino tinkas bei raštas derintas prie akmens",
+    "year": "2025",
+    "post": "DL0aW-3t3h1",
+    "date": "2025-07-07",
+    "sr": "general",
+    "diff": 2.372
+   },
+   {
+    "nn": "07",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-07",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-07-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Šiltai pilkas dekoratyvinis tinkas iš arti, matomi potėpių šešėliai",
+    "caption": "Dekoratyvus sienų tinkavimas. Parinktas sprendimas -buvusiom sienų problemom išspręsti",
+    "year": "2024",
+    "post": "C5VU6TEt8hY",
+    "date": "2024-04-04",
+    "sr": "original",
+    "diff": 9.505
+   },
+   {
+    "nn": "08",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-08",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-08-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Kambario kampas su tinkuota siena ir durimis į kitą patalpą",
+    "caption": "Dekoratyvus sienų tinkavimas. Parinktas sprendimas -buvusiom sienų problemom išspręsti",
+    "year": "2024",
+    "post": "C5VU6TEt8hY",
+    "date": "2024-04-04",
+    "sr": "original",
+    "diff": 7.064
+   },
+   {
+    "nn": "09",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-09",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-09-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Rusvai varinės spalvos siena su balta drobe rėme",
+    "caption": "Kartais nereikia daug-pakanka mažo \"prieskonio\"",
+    "year": "2023",
+    "post": "CsQXc90tdQc",
+    "date": "2023-05-15",
+    "sr": "general",
+    "diff": 2.72
+   },
+   {
+    "nn": "10",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-10",
+    "widths": [
+     600,
+     1057
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-10-1057.webp",
+    "w": 1057,
+    "h": 1057,
+    "orientation": "square",
+    "alt": "Lygaus pilko tinko plokštuma su švelniais šešėliais",
+    "caption": "Akcentinė siena - namų siela. Iškilaus reljefo raštas, prikaustantis žvilgsnius",
+    "year": "2023",
+    "post": "C0ZyhWsrnjw",
+    "date": "2023-12-03",
+    "sr": "original",
+    "diff": 3.864
+   },
+   {
+    "nn": "11",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-11",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-11-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Lygaus tinko siena, dienos šviesa slysta paviršiumi",
+    "caption": "Dekoratyvus sienų tinkavimas. Parinktas sprendimas -buvusiom sienų problemom išspręsti",
+    "year": "2024",
+    "post": "C5VU6TEt8hY",
+    "date": "2024-04-04",
+    "sr": "original",
+    "diff": 5.586
+   },
+   {
+    "nn": "12",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-tinkas-12",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-tinkas-12-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Švelnaus dekoratyvinio tinko siena, minkštas šešėlio perėjimas",
+    "caption": "Švelnus dekoratyvinis molio tinkas suteikia erdvei ramybės, gylio ir natūralaus charakterio",
+    "year": "2026",
+    "post": "DT0lw3yjMVJ",
+    "date": "2026-01-22",
+    "sr": "original",
+    "diff": 3.3
+   }
+  ],
+  "betono-imitacija": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/betono-imitacija-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/betono-imitacija-01-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Betono liejinio imitacijos paviršius su oro tarpeliais ir smulkiais burbuliukais",
+    "caption": "Betono liejinys: paviršius itin glotnus, turi oro tarpelių, burbuliukų",
+    "year": "2023",
+    "post": "CrWW60st8dG",
+    "date": "2023-04-22",
+    "sr": "wdn",
+    "diff": 2.094
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/betono-imitacija-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/betono-imitacija-02-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Betono liejinio imitacija iš arti, glotnus paviršius su dėmėmis",
+    "caption": "Betono liejinys: paviršius itin glotnus, turi oro tarpelių, burbuliukų",
+    "year": "2023",
+    "post": "CrWW60st8dG",
+    "date": "2023-04-22",
+    "sr": "general",
+    "diff": 2.452
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/betono-imitacija-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/betono-imitacija-03-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Betono liejinio imitacijos siena su šešėliu ir plokštumų sandūra",
+    "caption": "Betono liejinys: paviršius itin glotnus, turi oro tarpelių, burbuliukų",
+    "year": "2023",
+    "post": "CrWW60st8dG",
+    "date": "2023-04-22",
+    "sr": "general",
+    "diff": 1.925
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/betono-imitacija-04",
+    "widths": [
+     480,
+     768,
+     1080,
+     1440
+    ],
+    "jpg": "/img/t/betono-imitacija-04-1200.jpg",
+    "w": 1200,
+    "h": 2134,
+    "orientation": "portrait",
+    "alt": "Betono liejinių dekoro paviršius, pilki ir šilti tonai",
+    "caption": "Čia panašiai- tik skubi atidengt liejinių dekoro",
+    "year": "2025",
+    "post": "DK1jEHIt5ZT",
+    "date": "2025-06-13",
+    "sr": "general",
+    "diff": 1.378,
+    "cut": true
+   }
+  ],
+  "teksturiniai-paveikslai": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/teksturiniai-paveikslai-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-01-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Reljefinis paveikslas ant sienos, šalia užuolaidos ir tulpės vazoje",
+    "caption": "Šis rankų darbo vienetinis reljefinis paveikslas, tai šviesos ir šešėlio dialogas",
+    "year": "2026",
+    "post": "DVboKi_DNWJ",
+    "date": "2026-03-03",
+    "sr": "general",
+    "diff": 1.899
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/teksturiniai-paveikslai-02",
+    "widths": [
+     600,
+     1152
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-02-1152.webp",
+    "w": 1152,
+    "h": 1481,
+    "orientation": "portrait",
+    "alt": "Reljefinis paveikslas iš arti, juodas ir baltas profiliai su banguotomis linijomis",
+    "caption": "Paskutiniai potepiai ir ši porelė ieškos jaukaus būsto ~117X118cm",
+    "year": "2025",
+    "post": "DRP_IerDCUu",
+    "date": "2025-11-19",
+    "sr": "original",
+    "diff": 5.812
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-03-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Apšviestas reljefinis paveikslas nišoje vakaro metu",
+    "caption": "Šis rankų darbo vienetinis reljefinis paveikslas, tai šviesos ir šešėlio dialogas",
+    "year": "2026",
+    "post": "DVboKi_DNWJ",
+    "date": "2026-03-03",
+    "sr": "general",
+    "diff": 1.775
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-04-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Reljefinis paveikslas nišoje tarp užuolaidų, frontalus vaizdas",
+    "caption": "Šis rankų darbo vienetinis reljefinis paveikslas, tai šviesos ir šešėlio dialogas",
+    "year": "2026",
+    "post": "DVboKi_DNWJ",
+    "date": "2026-03-03",
+    "sr": "general",
+    "diff": 1.761
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-05-1200.webp",
+    "w": 1200,
+    "h": 2133,
+    "orientation": "portrait",
+    "alt": "Paparčio lapo reljefas rėme, pastatytas ant molberto",
+    "caption": "Paveikslai interjerui",
+    "year": "2024",
+    "post": "C-zeDUJtMsR",
+    "date": "2024-08-18",
+    "sr": "general",
+    "diff": 2.918
+   },
+   {
+    "nn": "06",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-06",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-06-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Drobė su moters profiliu ir žiedais ant šviesios sienos",
+    "caption": "Paveikslai irgi apie namų dekorą;)",
+    "year": "2026",
+    "post": "DYxg-j5DL3g",
+    "date": "2026-05-25",
+    "sr": "general",
+    "diff": 2.672
+   },
+   {
+    "nn": "07",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-07",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-07-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Drobė virš rausvos sofos su pagalvėlėmis",
+    "caption": "Paveikslai irgi apie namų dekorą;)",
+    "year": "2026",
+    "post": "DYxg-j5DL3g",
+    "date": "2026-05-25",
+    "sr": "general",
+    "diff": 2.334
+   },
+   {
+    "nn": "08",
+    "role": "gallery",
+    "base": "/img/t/teksturiniai-paveikslai-08",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/teksturiniai-paveikslai-08-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Drobė ant sienos, apačioje rausva sofa",
+    "caption": "Paveikslai irgi apie namų dekorą;)",
+    "year": "2026",
+    "post": "DYxg-j5DL3g",
+    "date": "2026-05-25",
+    "sr": "general",
+    "diff": 2.159
+   }
+  ],
+  "mikrocementas": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/mikrocementas-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/mikrocementas-01-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Kreminės spalvos danga sienoje su arkos kampu",
+    "caption": "Dekoratyviniu tinku atnaujinta erdvė privačioje sodyboje",
+    "year": "2023",
+    "post": "CtpApFJNK3i",
+    "date": "2023-06-18",
+    "sr": "wdn",
+    "diff": 2.951
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/mikrocementas-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/mikrocementas-02-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Ombre juoda ir pilka reljefinė danga iš arti",
+    "caption": "Akcentinės sienos puoštos reljefu, ombre juoda-pilka",
+    "year": "2023",
+    "post": "Ct54QYqN_Uw",
+    "date": "2023-06-25",
+    "sr": "original",
+    "diff": 4.856
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/mikrocementas-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/mikrocementas-03-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Didelė tamsi žalsvai pilka danga sienoje, erdvė dar be apdailos",
+    "caption": "Akcentinės sienos puoštos reljefu, ombre juoda-pilka",
+    "year": "2023",
+    "post": "Ct54QYqN_Uw",
+    "date": "2023-06-25",
+    "sr": "original",
+    "diff": 7.532
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/mikrocementas-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/mikrocementas-04-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Lygi kreminė danga, matomi švelnūs atspalvių perėjimai",
+    "caption": "Dekoratyviniu tinku atnaujinta erdvė privačioje sodyboje",
+    "year": "2023",
+    "post": "CtpApFJNK3i",
+    "date": "2023-06-18",
+    "sr": "wdn",
+    "diff": 2.47
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/mikrocementas-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/mikrocementas-05-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Arkos kampas, danga apeina lenktą paviršių",
+    "caption": "Dekoratyviniu tinku atnaujinta erdvė privačioje sodyboje",
+    "year": "2023",
+    "post": "CtpApFJNK3i",
+    "date": "2023-06-18",
+    "sr": "wdn",
+    "diff": 2.388
+   }
+  ],
+  "dekoratyvinis-dazymas": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/dekoratyvinis-dazymas-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-dazymas-01-1200.webp",
+    "w": 1200,
+    "h": 676,
+    "orientation": "landscape",
+    "alt": "Kambario siena su perlamutrinio atspalvio danga, televizorius ir žemos spintelės",
+    "caption": "Sienos dekoruotos dekoratyviais dažais su perlo spindesiu bei kvarciniu smėliu",
+    "year": "2023",
+    "post": "Csq1XRqN6Rq",
+    "date": "2023-05-25",
+    "sr": "original",
+    "diff": 4.464
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/dekoratyvinis-dazymas-02",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-dazymas-02-1200.webp",
+    "w": 1200,
+    "h": 1600,
+    "orientation": "portrait",
+    "alt": "Miegamojo siena su švytinčia dekoratyvine danga, minkštas galvūgalis ir užuolaida",
+    "caption": "Vandens pagrindo dekoratyvūs dažai interjerui su specialiais švytinčiais smėlio atspindžiais",
+    "year": "2024",
+    "post": "DB1Y81QNTtm",
+    "date": "2024-11-01",
+    "sr": "general",
+    "diff": 2.361
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-dazymas-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-dazymas-03-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Pavyzdžių lenta su skirtingų faktūrų plokštėmis po LED juosta",
+    "caption": "Jei turite klausimų-užsukite į svečius. Randamės Kaune, Raudondvario pl. 101-3A",
+    "year": "2023",
+    "post": "CswXupuNkM4",
+    "date": "2023-05-27",
+    "sr": "general",
+    "diff": 2.412
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-dazymas-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-dazymas-04-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Matinė smėlio faktūros siena su akcentine detale",
+    "caption": "Itališki matiniai dekoratyvūs dažai Dhibli, turintys lengvos smėlio tekstūros",
+    "year": "2023",
+    "post": "CpiO7aHt7KG",
+    "date": "2023-03-08",
+    "sr": "general",
+    "diff": 1.507
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/dekoratyvinis-dazymas-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/dekoratyvinis-dazymas-05-1200.webp",
+    "w": 1200,
+    "h": 1599,
+    "orientation": "portrait",
+    "alt": "Šilko efekto dažų siena su švelniu atspindžiu",
+    "caption": "Dekoratyvūs šilko efekto dažai. Gyvai kintanti siena, su švelniu atspindžiu",
+    "year": "2023",
+    "post": "C0mCQQdt2hV",
+    "date": "2023-12-08",
+    "sr": "general",
+    "diff": 1.764
+   }
+  ],
+  "zidiniu-apdaila": [
+   {
+    "nn": "01",
+    "role": "lead",
+    "base": "/img/t/zidiniu-apdaila-01",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/zidiniu-apdaila-01-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Svetainė su židiniu, uolos reljefo siena, medinis suolas ir žalvario spalvos žiedinis šviestuvas",
+    "caption": "Aukšta ir erdvi svetainė reikalavo stipraus įspūdžio",
+    "year": "2026",
+    "post": "DaJFwsWDBtp",
+    "date": "2026-06-28",
+    "sr": "general",
+    "diff": 2.018
+   },
+   {
+    "nn": "02",
+    "role": "detail",
+    "base": "/img/t/zidiniu-apdaila-02",
+    "widths": [
+     600,
+     1023
+    ],
+    "large": "/img/t/zidiniu-apdaila-02-1023.webp",
+    "w": 1023,
+    "h": 1023,
+    "orientation": "square",
+    "alt": "Tamsi židinio apdailos danga iš arti",
+    "caption": "Židinio apdaila atlikta su Valpaint Meteor dekoratyviu tinku",
+    "year": "2026",
+    "post": "DaJFwsWDBtp",
+    "date": "2026-06-28",
+    "sr": "original",
+    "diff": 3.076
+   },
+   {
+    "nn": "03",
+    "role": "gallery",
+    "base": "/img/t/zidiniu-apdaila-03",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/zidiniu-apdaila-03-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Ta pati svetainė iš kito taško, matyti visas židinio blokas ir eglutės raštas grindyse",
+    "caption": "Aukšta ir erdvi svetainė reikalavo stipraus įspūdžio",
+    "year": "2026",
+    "post": "DaJFwsWDBtp",
+    "date": "2026-06-28",
+    "sr": "general",
+    "diff": 2.224
+   },
+   {
+    "nn": "04",
+    "role": "gallery",
+    "base": "/img/t/zidiniu-apdaila-04",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/zidiniu-apdaila-04-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "orientation": "square",
+    "alt": "Uolos reljefo siena su židinio bloku ir niša, pro langą krenta dienos šviesa",
+    "caption": "Aukšta ir erdvi svetainė reikalavo stipraus įspūdžio",
+    "year": "2026",
+    "post": "DaJFwsWDBtp",
+    "date": "2026-06-28",
+    "sr": "general",
+    "diff": 1.934
+   },
+   {
+    "nn": "05",
+    "role": "gallery",
+    "base": "/img/t/zidiniu-apdaila-05",
+    "widths": [
+     600,
+     1200
+    ],
+    "large": "/img/t/zidiniu-apdaila-05-1200.webp",
+    "w": 1200,
+    "h": 1500,
+    "orientation": "portrait",
+    "alt": "Laiptinės zonos siena, lygi danga ir vertikali sandūra",
+    "caption": "Užsakovas laiptinės zonai ir židinio apdailai išsirinko dažų spalvą",
+    "year": "2024",
+    "post": "C_I9RpVtfrp",
+    "date": "2024-08-26",
+    "sr": "original",
+    "diff": 8.616
+   }
+  ]
+ },
+ "materials": [
+  {
+   "nn": "01",
+   "role": "lead",
+   "base": "/img/t/materials-01",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-01-1200.webp",
+   "w": 1200,
+   "h": 1200,
+   "orientation": "square",
+   "alt": "Smėlio tonų reljefo paviršius iš arti, matomi burbuliukai ir pilkšvos dėmės",
+   "caption": "Siena Fosil. Vietom išryškėjantis reljefas, pilkšvi, rusvi, balti tonai, burbuliukai",
+   "year": "2023",
+   "post": "CpVDSg5I0JH",
+   "date": "2023-03-03",
+   "sr": "general",
+   "diff": 2.242,
+   "material": "fosil"
+  },
+  {
+   "nn": "02",
+   "role": "detail",
+   "base": "/img/t/materials-02",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-02-1200.webp",
+   "w": 1200,
+   "h": 1200,
+   "orientation": "square",
+   "alt": "Uolos reljefo siena su tamsia židinio kolona",
+   "caption": "Židinio apdaila atlikta su Valpaint Meteor dekoratyviu tinku",
+   "year": "2026",
+   "post": "DaJFwsWDBtp",
+   "date": "2026-06-28",
+   "sr": "general",
+   "diff": 2.287,
+   "material": "valpaint-meteor"
+  },
+  {
+   "nn": "03",
+   "role": "gallery",
+   "base": "/img/t/materials-03",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-03-1200.webp",
+   "w": 1200,
+   "h": 1200,
+   "orientation": "square",
+   "alt": "Šviesaus reljefo paviršius su smulkiais burbuliukais",
+   "caption": "Siena Fosil. Tarsi primena paplūdimį",
+   "year": "2023",
+   "post": "CpVDSg5I0JH",
+   "date": "2023-03-03",
+   "sr": "general",
+   "diff": 2.003,
+   "material": "fosil"
+  },
+  {
+   "nn": "04",
+   "role": "gallery",
+   "base": "/img/t/materials-04",
+   "widths": [
+    600,
+    1080
+   ],
+   "large": "/img/t/materials-04-1080.webp",
+   "w": 1080,
+   "h": 1920,
+   "orientation": "portrait",
+   "alt": "Molio tinko paviršius su minkštu šešėlio perėjimu",
+   "caption": "Bendram rezultate molis visada labai įjaukina erdves",
+   "year": "2024",
+   "post": "DCCd0LYtqrn",
+   "date": "2024-11-06",
+   "sr": "original",
+   "diff": 3.63,
+   "material": "mr-clay"
+  },
+  {
+   "nn": "05",
+   "role": "gallery",
+   "base": "/img/t/materials-05",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-05-1200.webp",
+   "w": 1200,
+   "h": 1600,
+   "orientation": "portrait",
+   "alt": "Pilko molio tinko paviršius, smulki frakcija",
+   "caption": "Švelnus dekoratyvinis molio tinkas suteikia erdvei ramybės, gylio ir natūralaus charakterio",
+   "year": "2026",
+   "post": "DT0lw3yjMVJ",
+   "date": "2026-01-22",
+   "sr": "original",
+   "diff": 4.315,
+   "material": "mr-clay"
+  },
+  {
+   "nn": "06",
+   "role": "gallery",
+   "base": "/img/t/materials-06",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-06-1200.webp",
+   "w": 1200,
+   "h": 1500,
+   "orientation": "portrait",
+   "alt": "Rankomis formuoti lapo formos sieninių šviestuvų korpusai ant žalsvo pagrindo",
+   "caption": "Sienos tinkuotos, kalkiniu tinku, kuriant minkštus šešėlius, o kartu padekoruoti ir sieniniai šviestuvai",
+   "year": "2025",
+   "post": "DIa6wkpNLge",
+   "date": "2025-04-14",
+   "sr": "general",
+   "diff": 1.764,
+   "material": "kalkinis-tinkas"
+  },
+  {
+   "nn": "07",
+   "role": "gallery",
+   "base": "/img/t/materials-07",
+   "widths": [
+    600,
+    720
+   ],
+   "large": "/img/t/materials-07-720.webp",
+   "w": 720,
+   "h": 1280,
+   "orientation": "portrait",
+   "alt": "Siena su žėručio dalelėmis, kurios atspindi šviesą",
+   "caption": "Neperkrautas dekoras su žėručiu, bet šis tik atspindi šviesą, todėl visiškai nėra įkyrus",
+   "year": "2024",
+   "post": "DA_b4uftYzI",
+   "date": "2024-10-11",
+   "sr": "original",
+   "diff": 3.711,
+   "material": "zerutis"
+  },
+  {
+   "nn": "08",
+   "role": "gallery",
+   "base": "/img/t/materials-08",
+   "widths": [
+    600,
+    1200
+   ],
+   "large": "/img/t/materials-08-1200.webp",
+   "w": 1200,
+   "h": 1593,
+   "orientation": "portrait",
+   "alt": "Televizoriaus siena su faktūrine danga ir vertikaliomis lamelėmis",
+   "caption": "Tekstūros interjere, tai tylus prabangos jausmas",
+   "year": "2026",
+   "post": "DU_eJkzjP_Z",
+   "date": "2026-02-20",
+   "sr": "general",
+   "diff": 2.605,
+   "material": "mr-clay"
+  }
+ ]
+}
