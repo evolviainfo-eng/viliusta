@@ -208,6 +208,8 @@
 .mb{display:grid;grid-template-columns:160px minmax(150px,210px) minmax(0,1fr);
   column-gap:clamp(24px,3vw,48px);align-items:start;
   padding:clamp(26px,3vw,42px) 0;border-bottom:1px solid var(--line)}
+.mb-nothumb .mb-head{grid-column:1 / 3;padding-top:2px}
+.mb-nothumb .mb-name{max-width:22ch}
 .mb-th img{width:160px;height:160px;object-fit:cover;display:block}
 .mb-th picture{display:block}
 .mb-name{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;
@@ -329,6 +331,7 @@
   .mdark-cols{grid-template-columns:minmax(0,1fr)}
   .mb{grid-template-columns:88px minmax(0,1fr);column-gap:18px;row-gap:14px}
   .mb-head{grid-column:2}
+  .mb-nothumb .mb-head{grid-column:1 / -1}
   .mb-body{grid-column:1 / -1}
   .mb-th img{width:88px;height:88px}
   .klist .mat-row{grid-template-columns:88px minmax(0,1fr)}

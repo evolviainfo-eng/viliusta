@@ -768,9 +768,12 @@ def build_medziagos(deep):
             body.append('<p class="mb-col">Spalvos: %s</p>'
                         % esc(', '.join(t(c) for c in m['colors'])))
         body.append('</div>')
-        blocks.append('<li class="mb rv"><div class="mb-th">%s</div>%s%s</li>'
-                      % (picture(ph, '160px') if ph else '',
-                         ''.join(head), ''.join(body)))
+        if ph:
+            blocks.append('<li class="mb rv"><div class="mb-th">%s</div>%s%s</li>'
+                          % (picture(ph, '160px'), ''.join(head), ''.join(body)))
+        else:
+            blocks.append('<li class="mb mb-nothumb rv">%s%s</li>'
+                          % (''.join(head), ''.join(body)))
     parts.append('<section class="mlist-wrap"><ul class="mlist">%s</ul></section>'
                  % ''.join(blocks))
 
