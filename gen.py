@@ -87,10 +87,23 @@ def short_caption(text, limit=80):
     return first.rstrip(' ,.;:!?')
 
 
+_SEEN_CAPS = set()
+
+
+def reset_caps():
+    """Kiekvienas puslapis pradeda nuo svaraus lapo."""
+    _SEEN_CAPS.clear()
+
+
 def cap_line(ph):
-    """caption · metai"""
+    """caption · metai; tas pats sakinys puslapyje kartojasi tik viena karta"""
     c = short_caption(ph.get('caption'))
     y = ph.get('year')
+    if c:
+        k = c.lower()
+        if k in _SEEN_CAPS:
+            return ''
+        _SEEN_CAPS.add(k)
     if c and y:
         return '%s · %s' % (c, y)
     return c or (y or '')
@@ -151,12 +164,16 @@ HOME_IMG = {
 }
 
 
+HOME_BG = {'d-juodavonia': '#54524d', 'd-laiptai': '#70655b', 'd-miegamasis': '#a8a298', 'd-praustuvas': '#70685d', 'd-tvzona': '#726964', 'd-veidrodziai': '#3d474a', 'd-vonia': '#7a7365', 'd-zidinys': '#867865', 'hero-vonia': '#4c4942', 'm-betonas': '#787975', 'm-dazai': '#5c5853', 'm-molis': '#726c65', 'm-paveikslai': '#917a5c', 'm-tinkas': '#a7a6a1', 'm-uola': '#66615a', 'm-zidinys': '#5f4132'}
+
+
 def home_photo(key):
     base, alt = HOME_IMG[key]
     return {
         'base': base, 'widths': [480, 768, 1080, 1440],
         'jpg': base + '-1200.jpg', 'w': 1200, 'h': 1600,
         'orientation': 'portrait', 'alt': alt, 'caption': '', 'year': '',
+        'bg': HOME_BG.get(base.split('/')[-1], ''),
     }
 
 
@@ -186,6 +203,12 @@ def kept_count(slug):
 
 # ------------------------------------------------------------------ markup ---
 
+def bg_style(ph):
+    """Vidutine nuotraukos spalva, kad kroviantis nebutu tuscios dezes."""
+    c = ph.get('bg')
+    return (' style="background-color:%s"' % c) if c else ''
+
+
 def srcset(base, widths, ext):
     return ', '.join('%s-%d.%s %dw' % (base, w, ext, w) for w in widths)
 
@@ -197,27 +220,27 @@ def picture(ph, sizes, eager=False, cls='', pcls=''):
         return (
             '<picture%s>'
             '<source type="image/webp" srcset="%s" sizes="%s">'
-            '<img src="%s" width="%d" height="%d" alt="%s"%s decoding="async"%s>'
+            '<img src="%s" width="%d" height="%d" alt="%s"%s%s decoding="async"%s>'
             '</picture>'
         ) % (
             (' class="%s"' % pcls) if pcls else '',
             srcset(ph['base'], ws, 'webp'), sizes,
             ph['large'], ph['w'], ph['h'], esc(ph['alt']),
-            loading,
+            bg_style(ph), loading,
             (' class="%s"' % cls) if cls else '',
         )
     return (
         '<picture%s>'
         '<source type="image/avif" srcset="%s" sizes="%s">'
         '<source type="image/webp" srcset="%s" sizes="%s">'
-        '<img src="%s" width="%d" height="%d" alt="%s"%s decoding="async"%s>'
+        '<img src="%s" width="%d" height="%d" alt="%s"%s%s decoding="async"%s>'
         '</picture>'
     ) % (
         (' class="%s"' % pcls) if pcls else '',
         srcset(ph['base'], ws, 'avif'), sizes,
         srcset(ph['base'], ws, 'webp'), sizes,
         ph['jpg'], ph['w'], ph['h'], esc(ph['alt']),
-        loading,
+        bg_style(ph), loading,
         (' class="%s"' % cls) if cls else '',
     )
 
@@ -401,13 +424,16 @@ def contact_block():
     <ul class="c-links pc-links">
       <li><a href="mailto:%s">%s</a></li>
       <li><a href="/#kontaktai">Rašyti užklausą</a></li>
+      <li><a href="%s" rel="noopener" target="_blank">WhatsApp</a></li>
       <li><a href="%s" rel="noopener" target="_blank">Instagram</a></li>
+      <li><a href="%s" rel="noopener" target="_blank">Facebook</a></li>
     </ul>
     <p class="c-area">%s · %s<br>%s</p>
   </div>
 </section>""" % (h2(['Aptarkime', 'jūsų sieną']), SITE['tel_href'],
                  esc(SITE['tel_display']), SITE['email'], SITE['email'],
-                 SITE['instagram'], esc(SITE['person']), esc(SITE['area']),
+                 SITE['whatsapp'], SITE['instagram'], SITE['facebook'],
+                 esc(SITE['person']), esc(SITE['area']),
                  esc(SITE['area_note']))
 
 
@@ -658,16 +684,16 @@ def build_deep(tech, deep):
 MAT_THUMB = {
     'mr-clay': ('home', 'm-molis'),
     'valpaint-meteor': ('home', 'm-zidinys'),
-    'cimentart': ('home', 'm-tinkas'),
-    'i-beton': ('home', 'm-tinkas'),
-    'e-volution': ('mat', '03'),
+    'cimentart': ('tech', ('mikrocementas', '04')),
+    'i-beton': None,
+    'e-volution': None,
     'dekoratyviniai-dazai': ('home', 'm-dazai'),
-    'dhibli': ('mat', '01'),
+    'dhibli': None,
     'fosil': ('mat', '03'),
-    'kalkinis-tinkas': ('mat', '05'),
+    'kalkinis-tinkas': None,
     'travertino-tinkas': ('tech', ('dekoratyvinis-tinkas', '05')),
-    'zerutis': ('home', 'm-dazai'),
-    'kvarcinis-smelis': ('mat', '01'),
+    'zerutis': ('mat', '07'),
+    'kvarcinis-smelis': None,
 }
 
 TECH_NAME = {tt['slug']: tt['name'] for tt in TECH['techniques']}
@@ -681,7 +707,10 @@ def mat_photo(nn):
 
 
 def thumb_photo(slug):
-    kind, key = MAT_THUMB[slug]
+    ent = MAT_THUMB.get(slug)
+    if not ent:
+        return None
+    kind, key = ent
     if kind == 'home':
         return home_photo(key)
     if kind == 'mat':
@@ -740,7 +769,8 @@ def build_medziagos(deep):
                         % esc(', '.join(t(c) for c in m['colors'])))
         body.append('</div>')
         blocks.append('<li class="mb rv"><div class="mb-th">%s</div>%s%s</li>'
-                      % (picture(ph, '160px'), ''.join(head), ''.join(body)))
+                      % (picture(ph, '160px') if ph else '',
+                         ''.join(head), ''.join(body)))
     parts.append('<section class="mlist-wrap"><ul class="mlist">%s</ul></section>'
                  % ''.join(blocks))
 
@@ -901,11 +931,15 @@ def main():
         print('  %s-%s: %s' % (s, nn, why))
     print('Failai:')
 
+    reset_caps()
     write('technikos/index.html', build_hub())
     for tech in TECH['techniques']:
         if tech['slug'] in deep:
+            reset_caps()
             write('technikos/%s/index.html' % tech['slug'], build_deep(tech, deep))
+    reset_caps()
     write('medziagos/index.html', build_medziagos(deep))
+    reset_caps()
     write('kainos/index.html', build_kainos(deep))
     write('sitemap.xml', build_sitemap(deep))
 

@@ -223,7 +223,7 @@ html.js .frame.in img{transform:none;transition:transform var(--d-clip) var(--ea
 
 /* ============ APIE ============ */
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8vw;
-  padding:var(--sp) var(--inset)}
+  padding:var(--sp) var(--inset) calc(var(--sp) * .4)}
 .about-copy p{margin-top:26px;color:var(--muted);max-width:46ch}
 .facts{margin-top:44px;border-top:1px solid var(--line)}
 .facts div{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -250,7 +250,7 @@ html.js .frame.in img{transform:none;transition:transform var(--d-clip) var(--ea
 
 /* ============ KONTAKTAI ============ */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8vw;
-  padding:var(--sp) var(--inset);border-top:1px solid var(--line)}
+  padding:calc(var(--sp) * .72) var(--inset) var(--sp);border-top:1px solid var(--line)}
 .c-tel{display:inline-block;margin-top:36px;font-size:24px}
 .c-links{list-style:none;margin-top:30px;display:flex;flex-direction:column;gap:10px}
 .c-links a{font-size:17px;position:relative;display:inline-block;padding:2px 0}

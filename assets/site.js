@@ -280,7 +280,7 @@ if (form){
     btn.disabled = true;
     note.className = 'form-note';
     note.textContent = 'Siunčiama…';
-    fetch('https://formsubmit.co/ajax/mbviliusta@gmail.com', {
+    fetch('https://formsubmit.co/ajax/info@evolvia.lt', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
