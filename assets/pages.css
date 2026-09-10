@@ -198,10 +198,6 @@
 @media (hover:hover) and (pointer:fine){ .dnext-links a:hover{padding-left:12px} }
 
 /* ---------------- /medziagos/ ---------------- */
-.mband{margin-top:clamp(52px,6.5vw,92px)}
-.mband-fig picture{display:block;height:min(60svh,620px);overflow:hidden}
-.mband-fig img{width:100%;height:100%;object-fit:cover;object-position:center}
-.mband-fig .cap{padding:12px var(--inset) 0}
 
 .mlist-wrap{padding:clamp(56px,7vw,104px) var(--inset) 0}
 .mlist{list-style:none;border-top:1px solid var(--line)}
@@ -319,7 +315,6 @@
   .pt-lead{font-size:19px}
   .tech-sum{font-size:19px}
   .tix-name,.mb-name,.kp-col p,.dnext-links a{font-size:21px}
-  .mband-fig picture{height:min(52svh,460px)}
 
   .tech-row{display:flex;column-gap:14px;overflow-x:auto;
     scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none}

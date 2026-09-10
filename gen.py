@@ -13,6 +13,7 @@ Visas matomas tekstas ateina is content/*.json. Idempotentiskas.
 Tik standartine biblioteka.
 """
 
+import hashlib
 import html
 import json
 import os
@@ -203,6 +204,23 @@ def kept_count(slug):
 
 # ------------------------------------------------------------------ markup ---
 
+def asset_v():
+    """Trumpa asset'u versija: pakeitus CSS/JS, keiciasi ir URL."""
+    h = hashlib.md5()
+    for f in ('assets/site.css', 'assets/pages.css',
+              'assets/site.js', 'assets/pages.js'):
+        with open(os.path.join(ROOT, f), 'rb') as fh:
+            h.update(fh.read())
+    return h.hexdigest()[:8]
+
+
+ASSET_V = None
+
+
+def av(path):
+    return '%s?v=%s' % (path, ASSET_V)
+
+
 def bg_style(ph):
     """Vidutine nuotraukos spalva, kad kroviantis nebutu tuscios dezes."""
     c = ph.get('bg')
@@ -387,8 +405,8 @@ def shell(path, title, desc, body, crumbs, og_desc=None):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/playfair-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/site.css?v=%(v)s">
+<link rel="stylesheet" href="/assets/pages.css?v=%(v)s">
 %(crumbs)s
 </head>
 <body class="pg">
@@ -404,14 +422,14 @@ def shell(path, title, desc, body, crumbs, og_desc=None):
 
 %(lb)s
 
-<script src="/assets/lenis.min.js" defer></script>
-<script src="/assets/site.js" defer></script>
-<script src="/assets/pages.js" defer></script>
+<script src="/assets/lenis.min.js?v=%(v)s" defer></script>
+<script src="/assets/site.js?v=%(v)s" defer></script>
+<script src="/assets/pages.js?v=%(v)s" defer></script>
 </body>
 </html>
 """ % dict(title=esc(title), desc=esc(desc), ogdesc=esc(og_desc or desc),
            url=url, host=HOST, crumbs=crumbs, nav=nav_html(path),
-           body=body, foot=footer_html(path), lb=LIGHTBOX)
+           body=body, foot=footer_html(path), lb=LIGHTBOX, v=ASSET_V)
 
 
 # ----------------------------------------------------------------- blokai ----
@@ -737,10 +755,6 @@ def build_medziagos(deep):
 </section>""" % (h1(H1_LINES['/medziagos/']), esc(t(page['lead'])),
                  ' '.join(esc(t(x)) for x in page['intro'])))
 
-    band = mat_photo('04')
-    parts.append('<section class="mband rv">%s</section>'
-                 % plain_figure(band, '100vw', eager=True, cls='mband-fig'))
-
     blocks = []
     for m in MAT['materials']:
         slug = m['slug']
@@ -920,7 +934,24 @@ def write(rel, text):
     print('  ->  %s' % rel)
 
 
+def stamp_index():
+    """index.html asset nuorodos gauna ta pacia versija kaip generuoti puslapiai."""
+    p = os.path.join(ROOT, 'index.html')
+    with open(p, encoding='utf-8') as f:
+        s = f.read()
+    new = re.sub(r'(/assets/(?:site\.css|pages\.css|lenis\.min\.js|site\.js|pages\.js))(\?v=[0-9a-f]+)?',
+                 lambda m: '%s?v=%s' % (m.group(1), ASSET_V), s)
+    if new != s:
+        with open(p, 'w', encoding='utf-8') as f:
+            f.write(new)
+        print('  ->  index.html (asset v=%s)' % ASSET_V)
+    else:
+        print('   =  index.html')
+
+
 def main():
+    global ASSET_V
+    ASSET_V = asset_v()
     deep = deep_slugs()
     print('Gilieji puslapiai (deep_page true IR >=8 paliktos nuotraukos):')
     for tech in TECH['techniques']:
@@ -945,6 +976,7 @@ def main():
     reset_caps()
     write('kainos/index.html', build_kainos(deep))
     write('sitemap.xml', build_sitemap(deep))
+    stamp_index()
 
 
 if __name__ == '__main__':
