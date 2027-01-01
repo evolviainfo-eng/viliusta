@@ -97,7 +97,7 @@
 <footer class="foot">
   <nav class="foot-nav" aria-label="Puslapiai"><a href="/#darbai">Darbai</a><a href="/technikos/" aria-current="page">Technikos</a><a href="/medziagos/">Medžiagos</a><a href="/kainos/">Kainos</a><a href="/#apie">Apie</a></nav>
   <img src="/logo-mark.png" alt="MSD monograma" width="30" height="30">
-  <p>© 2026 MB Viliusta MSD · Meninis sienų dekoravimas · Kaunas</p>
+  <p>© <span data-year>2027</span> MB Viliusta MSD · Meninis sienų dekoravimas · Kaunas</p>
   <a href="tel:+37062028824">+370 620 28824</a>
 </footer>
 
@@ -110,5 +110,6 @@
 <script src="/assets/lenis.min.js?v=28c582fc" defer></script>
 <script src="/assets/site.js?v=28c582fc" defer></script>
 <script src="/assets/pages.js?v=28c582fc" defer></script>
+<script>for(const e of document.querySelectorAll("[data-year]"))e.textContent=new Date().getFullYear()</script>
 </body>
 </html>
